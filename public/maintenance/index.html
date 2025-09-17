@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance - FCLLO | Family Circle Love Lab Organization</title>
+    <meta name="description" content="FCLLO website is currently under maintenance. We'll be back soon with improved features and services.">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23F97316'/%3E%3Ctext x='50' y='60' text-anchor='middle' fill='white' font-family='Arial, sans-serif' font-size='24' font-weight='bold'%3EFCLLO%3C/text%3E%3C/svg%3E">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Maintenance - FCLLO">
+    <meta property="og:description" content="FCLLO website is currently under maintenance. We'll be back soon!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fcllo.org.rw">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* FCLLO Brand Colors and Styling */
+        :root {
+            --fcllo-orange: #F97316;
+            --fcllo-orange-dark: #EA580C;
+            --fcllo-orange-light: #FED7AA;
+            --fcllo-green: #22C55E;
+            --fcllo-blue: #3B82F6;
+            --gray-50: #F9FAFB;
+            --gray-100: #F3F4F6;
+            --gray-200: #E5E7EB;
+            --gray-300: #D1D5DB;
+            --gray-400: #9CA3AF;
+            --gray-500: #6B7280;
+            --gray-600: #4B5563;
+            --gray-700: #374151;
+            --gray-800: #1F2937;
+            --gray-900: #111827;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, rgba(249, 115, 22, 0.05) 0%, rgba(255, 255, 255, 1) 50%, rgba(59, 130, 246, 0.05) 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-800);
+            line-height: 1.6;
+        }
+
+        .maintenance-container {
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .logo-container {
+            margin-bottom: 2rem;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: var(--fcllo-orange);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        .logo-text {
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .organization-name {
+            margin-bottom: 0.5rem;
+        }
+
+        .organization-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin: 0;
+        }
+
+        .organization-subtitle {
+            color: var(--fcllo-orange);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .maintenance-content {
+            background: white;
+            border-radius: 1rem;
+            padding: 3rem 2rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid var(--gray-200);
+            margin-top: 2rem;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .maintenance-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--fcllo-orange), var(--fcllo-orange-dark));
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .gear-icon {
+            width: 30px;
+            height: 30px;
+            fill: white;
+            animation: rotate 3s linear infinite;
+        }
+
+        .maintenance-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--fcllo-orange), var(--fcllo-orange-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .maintenance-description {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .info-card {
+            background: var(--gray-50);
+            border: 1px solid var(--gray-200);
+            border-radius: 0.75rem;
+            padding: 1.5rem 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: var(--fcllo-orange);
+        }
+
+        .info-icon {
+            width: 24px;
+            height: 24px;
+            fill: var(--fcllo-orange);
+            margin-bottom: 0.5rem;
+        }
+
+        .info-title {
+            font-weight: 600;
+            color: var(--gray-900);
+            margin-bottom: 0.25rem;
+        }
+
+        .info-text {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, var(--fcllo-orange), var(--fcllo-orange-dark));
+            color: white;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .contact-title {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item:hover {
+            color: white;
+        }
+
+        .contact-icon {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .progress-bar {
+            background: var(--gray-200);
+            border-radius: 1rem;
+            height: 8px;
+            margin: 2rem 0 1rem 0;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, var(--fcllo-orange), var(--fcllo-green));
+            height: 100%;
+            border-radius: 1rem;
+            animation: progress 3s ease-in-out infinite;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(34, 197, 94, 0.1);
+            color: var(--fcllo-green);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid rgba(34, 197, 94, 0.2);
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--fcllo-green);
+            border-radius: 50%;
+            animation: blink 1.5s infinite;
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes progress {
+            0% { width: 30%; }
+            50% { width: 70%; }
+            100% { width: 30%; }
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 640px) {
+            .maintenance-container {
+                width: 95%;
+                padding: 1rem;
+            }
+
+            .maintenance-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .maintenance-title {
+                font-size: 1.5rem;
+            }
+
+            .organization-title {
+                font-size: 1.5rem;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+        }
+
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: linear-gradient(135deg, rgba(249, 115, 22, 0.1) 0%, rgba(17, 24, 39, 1) 50%, rgba(59, 130, 246, 0.1) 100%);
+            }
+
+            .maintenance-content {
+                background: var(--gray-900);
+                border-color: var(--gray-700);
+                color: var(--gray-100);
+            }
+
+            .maintenance-title {
+                color: var(--gray-100);
+            }
+
+            .maintenance-description {
+                color: var(--gray-300);
+            }
+
+            .info-card {
+                background: var(--gray-800);
+                border-color: var(--gray-700);
+            }
+
+            .info-title {
+                color: var(--gray-100);
+            }
+
+            .info-text {
+                color: var(--gray-300);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="maintenance-container">
+        <!-- FCLLO Logo and Branding -->
+        <div class="logo-container">
+            <div class="logo">
+                <span class="logo-text">FCLLO</span>
+            </div>
+            <div class="organization-name">
+                <h1 class="organization-title">Family Circle Love Lab</h1>
+                <p class="organization-subtitle">Organization</p>
+            </div>
+        </div>
+
+        <!-- Maintenance Content -->
+        <div class="maintenance-content">
+            <div class="maintenance-icon">
+                <svg class="gear-icon" viewBox="0 0 24 24">
+                    <path d="M12,15.5A3.5,3.5 0 0,1 8.5,12A3.5,3.5 0 0,1 12,8.5A3.5,3.5 0 0,1 15.5,12A3.5,3.5 0 0,1 12,15.5M19.43,12.97C19.47,12.65 19.5,12.33 19.5,12C19.5,11.67 19.47,11.34 19.43,11L21.54,9.37C21.73,9.22 21.78,8.95 21.66,8.73L19.66,5.27C19.54,5.05 19.27,4.96 19.05,5.05L16.56,6.05C16.04,5.66 15.5,5.32 14.87,5.07L14.5,2.42C14.46,2.18 14.25,2 14,2H10C9.75,2 9.54,2.18 9.5,2.42L9.13,5.07C8.5,5.32 7.96,5.66 7.44,6.05L4.95,5.05C4.73,4.96 4.46,5.05 4.34,5.27L2.34,8.73C2.22,8.95 2.27,9.22 2.46,9.37L4.57,11C4.53,11.34 4.5,11.67 4.5,12C4.5,12.33 4.53,12.65 4.57,12.97L2.46,14.63C2.27,14.78 2.22,15.05 2.34,15.27L4.34,18.73C4.46,18.95 4.73,19.03 4.95,18.95L7.44,17.94C7.96,18.34 8.5,18.68 9.13,18.93L9.5,21.58C9.54,21.82 9.75,22 10,22H14C14.25,22 14.46,21.82 14.5,21.58L14.87,18.93C15.5,18.68 16.04,18.34 16.56,17.94L19.05,18.95C19.27,19.03 19.54,18.95 19.66,18.73L21.66,15.27C21.78,15.05 21.73,14.78 21.54,14.63L19.43,12.97Z"/>
+                </svg>
+            </div>
+
+            <h2 class="maintenance-title">We'll Be Right Back!</h2>
+            
+            <p class="maintenance-description">
+                Our website is currently undergoing scheduled maintenance to improve your experience. 
+                We're working hard to bring you enhanced features and better performance. 
+                Thank you for your patience!
+            </p>
+
+            <!-- Status Badge -->
+            <div class="status-badge">
+                <div class="status-dot"></div>
+                <span>Maintenance in Progress</span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+
+            <!-- Information Grid -->
+            <!-- <div class="info-grid">
+                <div class="info-card">
+                    <svg class="info-icon" viewBox="0 0 24 24">
+                        <path d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"/>
+                    </svg>
+                    <div class="info-title">Estimated Duration</div>
+                    <div class="info-text">2-4 hours</div>
+                </div>
+
+                <div class="info-card">
+                    <svg class="info-icon" viewBox="0 0 24 24">
+                        <path d="M9,10H7V12H9V10M13,10H11V12H13V10M17,10H15V12H17V10M19,3H18V1H16V3H8V1H6V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5A2,2 0 0,0 19,3M19,19H5V8H19V19Z"/>
+                    </svg>
+                    <div class="info-title">Maintenance Type</div>
+                    <div class="info-text">System Updates</div>
+                </div>
+
+                <div class="info-card">
+                    <svg class="info-icon" viewBox="0 0 24 24">
+                        <path d="M12,2C13.1,2 14,2.9 14,4C14,5.1 13.1,6 12,6C10.9,6 10,5.1 10,4C10,2.9 10.9,2 12,2M21,9V7L15,1H5C3.89,1 3,1.89 3,3V21A2,2 0 0,0 5,23H19A2,2 0 0,0 21,21V9M19,9H14V4H19V9Z"/>
+                    </svg>
+                    <div class="info-title">What's New</div>
+                    <div class="info-text">Enhanced Features</div>
+                </div>
+            </div> -->
+
+            <!-- Contact Section -->
+            <div class="contact-section">
+                <div class="contact-title">Need immediate assistance?</div>
+                <div class="contact-info">
+                    <a href="mailto:contact@fcllo.rw" class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24">
+                            <path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/>
+                        </svg>
+                        contact@fcllo.rw
+                    </a>
+                    <a href="tel:+250788529315" class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24">
+                            <path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/>
+                        </svg>
+                        (+250) 788 529 315
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-refresh the page every 30 minutes to check if maintenance is complete
+        setTimeout(function() {
+            window.location.reload();
+        }, 30 * 60 * 1000); // 30 minutes
+
+        // Show current time
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('en-RW', {
+                hour12: false,
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+            document.title = `Maintenance (${timeString}) - FCLLO`;
+        }
+
+        updateTime();
+        setInterval(updateTime, 60000); // Update every minute
+
+        // Add some interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click effect to info cards
+            const infoCards = document.querySelectorAll('.info-card');
+            infoCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'translateY(-2px)';
+                    }, 150);
+                });
+            });
+
+            // Console message for developers
+            console.log('%cFCLLO Maintenance Mode', 'color: #F97316; font-size: 20px; font-weight: bold;');
+            console.log('%cThe website is currently under maintenance. We appreciate your patience!', 'color: #6B7280; font-size: 14px;');
+        });
+    </script>
+</body>
+</html>
